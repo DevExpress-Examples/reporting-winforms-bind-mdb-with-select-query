@@ -16,7 +16,7 @@ namespace RuntimeBindingToMdbDatabase {
 #region #code
 private SqlDataSource BindToData() {
     // Create a data source with the required connection parameters.  
-    Access97ConnectionParameters connectionParameters = new Access97ConnectionParameters("../../nwind.mdb", "", "");
+    Access2007ConnectionParameters connectionParameters = new Access2007ConnectionParameters("../../nwind.mdb", "");
     SqlDataSource ds = new SqlDataSource(connectionParameters);
 
     // Create a SELECT query.

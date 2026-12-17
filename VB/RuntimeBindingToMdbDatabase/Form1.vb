@@ -15,7 +15,7 @@ Namespace RuntimeBindingToMdbDatabase
 #Region "#code"
         Private Function BindToData() As SqlDataSource
             ' Create a data source with the required connection parameters.  
-            Dim connectionParameters As New Access97ConnectionParameters("../../nwind.mdb", "", "")
+            Dim connectionParameters As New Access2007ConnectionParameters("../../nwind.mdb", "")
             Dim ds As New SqlDataSource(connectionParameters)
 
             ' Create a SELECT query.
